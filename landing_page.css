@@ -1,0 +1,120 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  background: rgba(255, 255, 255, 0.9);
+}
+.navbar-brand {
+  font-weight: 700;
+  color: #7a4fff !important;
+}
+.navbar .nav-link {
+  color: #444 !important;
+  font-weight: 500;
+}
+
+.pastel-btn {
+  background: linear-gradient(45deg, #7a4fff, #6ec6ff, #ffffff);
+  border: none;
+  color: #fff !important;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 30px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.pastel-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  text-align: center;
+  color: #fff;
+}
+.carousel-item img {
+  height: 100vh;
+  object-fit: cover;
+  opacity: 0.6;
+}
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 12px;
+  animation: float 4s ease-in-out infinite;
+}
+.hero-content h1 {
+  font-size: 4rem;
+  font-weight: 700;
+}
+.hero-content p {
+  font-size: 1.5rem;
+}
+@keyframes float {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+  50% { transform: translate(-50%, -50%) translateY(-15px); }
+}
+
+.main-section {
+  background: linear-gradient(120deg, #7a4fff, #6ec6ff, #ffffff);
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+  padding: 60px 0;
+}
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.tool-logo {
+  width: 70px;
+  transition: transform 0.3s ease;
+}
+.tool-logo:hover {
+  transform: scale(1.2) rotate(10deg);
+}
+
+.product-card {
+  border-radius: 12px;
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+.product-card h4 {
+  color: #7a4fff;
+}
+
+.testimonial-card {
+  border-radius: 12px;
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+footer {
+  background: rgba(255, 255, 255, 0.9);
+  color: #222;
+  padding: 20px 0;
+}
+.social-logo {
+  width: 30px;
+  margin: 0 10px;
+  filter: invert(34%) sepia(77%) saturate(735%) hue-rotate(230deg) brightness(95%) contrast(92%);
+  transition: transform 0.3s;
+}
+.social-logo:hover {
+  transform: scale(1.2);
+}
